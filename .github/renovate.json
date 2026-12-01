@@ -1,0 +1,34 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "baseBranchPatterns": [
+    "dev"
+  ],
+  "dependencyDashboardApproval": true,
+  "minimumReleaseAge": "7 days",
+  "prConcurrentLimit": 5,
+  "vulnerabilityAlerts": {
+    "dependencyDashboardApproval": false,
+    "minimumReleaseAge": null
+  },
+  "packageRules": [
+    {
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "non-major ({{manager}})",
+      "groupSlug": "non-major-{{manager}}"
+    },
+    {
+      "matchPackageNames": [
+        "larex-action-sdk"
+      ],
+      "groupName": "larex-action-sdk",
+      "groupSlug": "larex-action-sdk",
+      "minimumReleaseAge": null
+    }
+  ]
+}
